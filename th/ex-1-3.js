@@ -6,7 +6,16 @@
     3. เมื่อ Algorithm นี้ทำงานจะเห็นผลลัพธ์ด้านล่าง
 */
 
-// Start coding here
+function generatePattern(size) {
+  let result = "";
+  for (let i = 0; i < size; i++) {
+    for (let j = 0; j < size - i; j++) {
+      result += "*";
+    }
+    result += "\n";
+  }
+  return result;
+}
 
 console.log(generatePattern(3)); 
 
