@@ -6,7 +6,15 @@
     - เมื่อ Algorithm นี้ทำงาน จะต้องเห็นผลลัพธ์ด้านล่าง
 */
 
-// Start coding here
+function multiplyByTwo(matrix) {
+  result = [];
+  for (let i = 0; i < matrix.length; i++) {
+    for (let j = 0; j < matrix[i].length; j++) {
+      result.push(matrix[i][j] * 2);
+    }
+  }
+  return result;
+}
 
 const matrix = [
   [11, 22],
